@@ -480,3 +480,17 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# Configuracoes locais e credenciais
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+
+# Logs
+logs/
+*.log
+
+# Certificados privados
+*.pfx
+*.p12
