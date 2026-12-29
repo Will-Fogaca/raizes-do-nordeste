@@ -21,7 +21,7 @@ A aplicação está sendo desenvolvida como uma API REST utilizando C# e .NET, c
 
 | Tecnologia            | Finalidade                     |
 | --------------------- | ------------------------------ |
-| C# / .NET 10          | Desenvolvimento da aplicação   |
+| C# / .NET 9.0          | Desenvolvimento da aplicação   |
 | ASP.NET Core          | Construção da API REST         |
 | Entity Framework Core | Mapeamento objeto-relacional   |
 | SQL Server            | Banco de dados relacional      |
@@ -71,7 +71,7 @@ Para executar o ambiente de desenvolvimento, serão necessários:
 - Docker Desktop
 - Docker Compose
 
-O SDK do .NET 10 também é recomendado para desenvolvimento local e execução dos comandos de desenvolvimento.
+O SDK do .NET 9 também é recomendado para desenvolvimento local e execução dos comandos de desenvolvimento.
 
 ## Como executar
 
