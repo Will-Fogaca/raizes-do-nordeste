@@ -14,21 +14,21 @@ A aplicação está sendo desenvolvida como uma API REST utilizando C# e .NET, c
 
 **Willian Cruz Fogaça**
 
-- LinkedIn: www.linkedin.com/in/willcfogaca
+- LinkedIn: [linkedin.com/in/willcfogaca](https://www.linkedin.com/in/willcfogaca)
 - E-mail: wilcruzfpro@gmail.com
 
 ## Tecnologias previstas
 
-| Tecnologia            | Finalidade                     |
-| --------------------- | ------------------------------ |
-| C# / .NET 9.0          | Desenvolvimento da aplicação   |
-| ASP.NET Core          | Construção da API REST         |
-| Entity Framework Core | Mapeamento objeto-relacional   |
-| SQL Server            | Banco de dados relacional      |
-| Docker                | Containerização da aplicação   |
-| Docker Compose        | Orquestração do ambiente local |
-| JWT Bearer            | Autenticação e autorização     |
-| Swagger / OpenAPI     | Documentação da API            |
+| Tecnologia | Finalidade |
+|---|---|
+| C# / .NET 9 | Desenvolvimento da aplicação |
+| ASP.NET Core | Construção da API REST |
+| Entity Framework Core | Mapeamento objeto-relacional |
+| SQL Server 2022 | Banco de dados relacional |
+| Docker | Containerização da aplicação |
+| Docker Compose | Orquestração do ambiente local |
+| JWT Bearer | Autenticação e autorização |
+| Swagger / OpenAPI | Documentação da API |
 
 ## Arquitetura
 
@@ -44,10 +44,10 @@ O projeto utiliza uma arquitetura monolítica organizada com os princípios de D
 ```text
 RaizesNordeste/
 ├── src/
-│   ├── RaizesNordeste.API/
-│   ├── RaizesNordeste.Application/
-│   ├── RaizesNordeste.Domain/
-│   └── RaizesNordeste.Infrastructure/
+│   ├── RaizesDoNordeste.Api/
+│   ├── RaizesDoNordeste.Application/
+│   ├── RaizesDoNordeste.Domain/
+│   └── RaizesDoNordeste.Infrastructure/
 │
 ├── tests/
 ├── docs/
@@ -65,17 +65,92 @@ RaizesNordeste/
 
 ## Pré-requisitos
 
-Para executar o ambiente de desenvolvimento, serão necessários:
+- [Git](https://git-scm.com/)
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
 
-- Git
-- Docker Desktop
-- Docker Compose
+O Docker Desktop deve estar instalado e em execução.
 
-O SDK do .NET 9 também é recomendado para desenvolvimento local e execução dos comandos de desenvolvimento.
+O SDK do .NET 9 é recomendado para desenvolvimento local.
 
 ## Como executar
 
-As instruções de inicialização com Docker Compose serão documentadas após a configuração do ambiente de containers.
+### 1. Clonar o repositório
+
+```bash
+git clone https://github.com/Will-Fogaca/raizes-do-nordeste.git
+```
+
+Acesse a pasta do projeto:
+
+```bash
+cd raizes-do-nordeste
+```
+
+### 2. Configurar as variáveis de ambiente
+
+Crie o arquivo `.env` utilizando o modelo disponibilizado:
+
+```cmd
+copy .env.example .env
+```
+
+Abra o arquivo `.env` e configure as variáveis necessárias, principalmente a senha do SQL Server.
+
+```dotenv
+ASPNETCORE_ENVIRONMENT=Development
+
+SQLSERVER_PORT=1433
+SQLSERVER_DATABASE=RaizesNordesteDb
+SQLSERVER_USER=sa
+SQLSERVER_PASSWORD=SuaSenhaForteAqui
+```
+
+Utilize uma senha forte que atenda aos requisitos do SQL Server.
+
+### 3. Executar a aplicação
+
+Na raiz do projeto, execute:
+
+```bash
+docker compose up --build -d
+```
+
+O Docker Compose será responsável por construir a imagem da API e iniciar os containers da aplicação e do SQL Server.
+
+Na primeira execução, a construção das imagens pode levar alguns minutos.
+
+### 4. Acessar a aplicação
+
+Após a inicialização dos containers, a API estará disponível em:
+
+```text
+http://localhost:8080
+```
+
+A porta `1433` será utilizada pelo SQL Server.
+
+Os endpoints da API podem ser testados utilizando ferramentas como:
+
+- [Postman](https://www.postman.com/)
+- [Insomnia](https://insomnia.rest/)
+
+### 5. Encerrar a aplicação
+
+Para parar e remover os containers:
+
+```bash
+docker compose down
+```
+
+Os dados do SQL Server são preservados no volume Docker.
+
+Para remover também os dados persistidos:
+
+```bash
+docker compose down -v
+```
+
+**Atenção:** o segundo comando apaga os dados armazenados no banco de dados.
 
 ## Status do projeto
 
