@@ -1,11 +1,52 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.37314.3 d17.14
+# Visual Studio Version 18
+VisualStudioVersion = 18.13.12514.329 stable
 MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{56A46B95-D5B2-4E8B-AA5A-D68A1DAD55CE}"
+	ProjectSection(SolutionItems) = preProject
+		src\RaizesDoNordeste.Domain\RaizesDoNordeste.Domain.csproj = src\RaizesDoNordeste.Domain\RaizesDoNordeste.Domain.csproj
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{E4C9334A-86E4-44D0-B5AF-F8D76DDCEE7D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{247E7819-2A0F-466C-BDAB-FDD7A1ED9F41}"
+	ProjectSection(SolutionItems) = preProject
+		README.md = README.md
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RaizesDoNordeste.Api", "src\RaizesDoNordeste.Api\RaizesDoNordeste.Api.csproj", "{A6C5A8A3-47EB-4EE1-1071-5472E1A6C543}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RaizesDoNordeste.Application", "src\RaizesDoNordeste.Application\RaizesDoNordeste.Application.csproj", "{2F2C2655-48AC-34BC-1813-0AB49787BE44}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RaizesDoNordeste.Infrastructure", "src\RaizesDoNordeste.Infrastructure\RaizesDoNordeste.Infrastructure.csproj", "{0666D1B3-FF81-1831-4F9E-E06338EFD176}"
+EndProject
 Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A6C5A8A3-47EB-4EE1-1071-5472E1A6C543}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6C5A8A3-47EB-4EE1-1071-5472E1A6C543}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6C5A8A3-47EB-4EE1-1071-5472E1A6C543}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6C5A8A3-47EB-4EE1-1071-5472E1A6C543}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F2C2655-48AC-34BC-1813-0AB49787BE44}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F2C2655-48AC-34BC-1813-0AB49787BE44}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F2C2655-48AC-34BC-1813-0AB49787BE44}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F2C2655-48AC-34BC-1813-0AB49787BE44}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0666D1B3-FF81-1831-4F9E-E06338EFD176}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0666D1B3-FF81-1831-4F9E-E06338EFD176}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0666D1B3-FF81-1831-4F9E-E06338EFD176}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0666D1B3-FF81-1831-4F9E-E06338EFD176}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A6C5A8A3-47EB-4EE1-1071-5472E1A6C543} = {56A46B95-D5B2-4E8B-AA5A-D68A1DAD55CE}
+		{2F2C2655-48AC-34BC-1813-0AB49787BE44} = {56A46B95-D5B2-4E8B-AA5A-D68A1DAD55CE}
+		{0666D1B3-FF81-1831-4F9E-E06338EFD176} = {56A46B95-D5B2-4E8B-AA5A-D68A1DAD55CE}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {A441359F-A311-432D-A97A-8297E7B39EEC}
