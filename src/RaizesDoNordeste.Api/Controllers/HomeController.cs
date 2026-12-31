@@ -1,8 +1,10 @@
 ﻿using Microsoft.AspNetCore.Mvc;
+using RaizesDoNordeste.Api.Localization;
+using RaizesNordeste.Domain.Errors;
 
 namespace RaizesDoNordeste.Api.Controllers;
 
-[Route("api")]
+[Route("api/[controller]")]
 [ApiController]
 public class HomeController : ControllerBase
 {
@@ -18,4 +20,17 @@ public class HomeController : ControllerBase
             environment = Environment.GetEnvironmentVariable("ASPNETCORE_ENVIRONMENT")
         });
     }
+
+    [HttpGet("test-localization")]
+    public IActionResult TestLocalization([FromServices] IMessageResolver messageResolver)
+    {
+        var code = ErrorCodes.Profiles.NameRequired;
+
+        return Ok(new
+        {
+            Code = code,
+            Message = messageResolver.Resolve(code)
+        });
+    }
+
 }
